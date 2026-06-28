@@ -1,0 +1,25 @@
+# cpipe project config — edit freely. Each line shows the default; delete a line to use it.
+title: "{{TITLE}}"
+
+# Voice / narration (Gemini TTS)
+voice: Charon              # one voice for the whole channel = brand recognition
+tts_model: gemini-2.5-flash-preview-tts
+script_model: gemini-2.5-flash   # text model used by `draft`
+speaking_rate: 0.95        # 0.9–1.0 gives the calm documentary feel
+
+# Visual style (reused in every image prompt by `draft`)
+style_prompt: "western cartoon, cel-shaded, clean bold lineart, soft warm palette"
+
+# Render
+resolution: 1920x1080
+fps: 30
+default_motion: alternate  # zoom_in | zoom_out | pan_lr | pan_rl | still | alternate
+max_zoom: 1.18             # gentle Ken Burns push-in ceiling
+target_seconds_per_image: 5.0  # `segment` pacing: ~5s/scene -> ~12 images/min
+
+# Audio bed
+music: null                # drop a file at assets/music.mp3 then set: music: assets/music.mp3
+music_gain_db: -22         # how far the music sits under the narration
+
+# Captions
+caption_engine: whisper    # whisper | segment | none

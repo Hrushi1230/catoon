@@ -1,0 +1,8 @@
+Paste your full script here as normal prose, then run:  python pipeline.py segment --slug Highs
+
+Write naturally — full paragraphs are fine. The segmenter auto-detects your format:
+  * Plain prose            -> it splits into sentences and packs ~one scene per ~5 seconds.
+  * Blank line between beats -> each block becomes its own scene.
+  * One sentence per line    -> each line becomes its own scene.
+
+For a ~12-minute video aim for roughly 1,800 words. Delete this note before pasting.

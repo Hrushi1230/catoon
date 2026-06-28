@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Workflow(deep-research)",
+      "WebSearch",
+      "Bash(python pipeline.py doctor)",
+      "Bash(python pipeline.py build -h)",
+      "Bash(python pipeline.py build --slug sleep)"
+    ]
+  }
+}

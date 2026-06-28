@@ -1,0 +1,22 @@
+# cpipe project config — edit freely. Each line shows the default; delete a line to use it.
+title: "Sleep"
+
+# Voice / narration (Gemini TTS)
+voice: Charon              # one voice for the whole channel = brand recognition
+speaking_rate: 0.92        # slightly slower than boredom — this is a slow, calm history piece
+
+# Visual style (reused in every image prompt by `draft`)
+style_prompt: "western cartoon, cel-shaded, clean bold lineart, soft warm palette"
+
+# Render
+resolution: 1920x1080
+fps: 30
+default_motion: alternate  # zoom_in | zoom_out | pan_lr | pan_rl | still | alternate
+max_zoom: 1.18             # gentle Ken Burns push-in ceiling
+
+# Audio bed
+music: null                # drop a file at assets/music.mp3 then set: music: assets/music.mp3
+music_gain_db: -22         # how far the music sits under the narration
+
+# Captions
+caption_engine: whisper    # whisper | segment | none

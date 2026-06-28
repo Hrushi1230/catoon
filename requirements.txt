@@ -1,0 +1,11 @@
+# Runtime dependencies.
+# NOTE: Stage-1 Checkpoint A (T1-T3: doctor, Ken Burns, concat) uses ONLY the Python
+# stdlib + the ffmpeg/ffprobe binaries — nothing below is needed to render a video yet.
+# These are pulled in by later tasks:
+
+google-genai>=1.0.0      # T6 (per-segment TTS) + T10 (script draft)
+PyYAML>=6.0              # T4 (project.yaml config)
+python-dotenv>=1.0.0     # optional .env loading for GEMINI_API_KEY
+
+# Optional, heavy, lazy-imported — install only if you want whisper captions (T7):
+#   faster-whisper>=1.0.0

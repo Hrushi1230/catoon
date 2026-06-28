@@ -1,0 +1,27 @@
+# Secrets
+.env
+*.key
+
+# Generated media / per-project working files
+projects/*/audio/
+projects/*/clips/
+projects/*/build/
+projects/*/out/
+projects/*/scenes/
+demo.mp4
+*.mp4
+*.wav
+*.mp3
+
+# Model caches
+.cache/
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
